@@ -28,5 +28,5 @@ napi = { version = "2", default-features = false, features = [
   "napi5",
   "serde-json",
 ] }
-crossbeam-channel = { version = "0.5.6", optional = true }
+crossbeam-channel = { version = "0.5.15", optional = true }
 rayon = { version = "1.5.1", optional = true }
